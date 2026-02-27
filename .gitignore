@@ -1,0 +1,15 @@
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# PowerShell
+*.psm1.bak
+*_history.xml
